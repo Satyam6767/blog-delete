@@ -1,0 +1,197 @@
+html
+css
+bootstrap
+javascript
+
+
+static, dynamic, responsive, 
+
+
+
+
+REACT => 
+
+react is a javascript frontend library.
+it is used to build user interface.
+it is also called single page application.(SPA).
+it allows to create reusable ui.
+it is component based architecture
+jsx(javascript xml) => let you write html like syntaxt inside javascript
+
+
+how to install react => 
+1. cra => create-react-app =>
+	a) npx create-react-app myproject-cra
+	b) cd myproject-cra
+	c) npm start
+2. vite => through vite
+	a)
+	b)
+	c)
+
+
+
+files and folder structure => 
+	readme.md => information about that project, how to install, how to run 
+	package.json => packages, dependencies names and their version.
+	package-lock.json => it is detail  version of package-lock.json
+	gitignore => ignore the file and folders whose name is written in this file
+	src => the ui code 
+	public =>  one index.html file, and our images
+	node_modules= > actual code of libraries, dependencies 
+
+
+
+
+
+component => 
+	in react  the ui is built using component-> small, reusable piece of code
+	component name start with capital letter
+	they return jsx (looks like html but is javascript syntaxt)
+
+two types of component => 
+
+
+1. class component => A class component in react is a class that extends react.component and includes a render()
+						method  that return jsx.
+
+						before react hooks , class components were the only way to use state and lifecycle methods
+
+						extends => the extends keyword is used in class inheritence.
+									it means myclasscomponent is inheritting all the properties and methods from 
+									the built in react.component
+						render() => the render() methods define what the ui of the component should look like 
+
+						lifecycle methods => class compoent have built in lifecycle methods that runs at 
+											different stages of the components life.
+											    phase          		methods
+											1. mounting         componentDidMount        when first time component created
+											2. updating			componentDidUpdate       called when a state/variable change
+											3. unmounting		componentwillunmount     called before component is removed 
+
+
+
+
+
+2. functional component => 
+
+
+		rendering logic => 
+						1. basic rendering
+						2. functional rendering => {function()}
+						3. conditional rendering => render different components based upon conditions
+
+
+
+
+		props => In React, "props" (short for "properties") are a mechanism for 
+				passing data from a parent component to a child component. 
+				They are the primary way components communicate with each other
+				 and allow for the creation of reusable and dynamic components.
+
+
+		prop drilling =>Prop drilling in React refers to the process of passing data
+		 (props) from a parent component down through multiple layers of nested
+		  child components, even when some of the intermediate components do not 
+		  directly use those props. 
+
+
+
+
+		  how to avoid from prop-drilling=> context-api
+
+
+
+		context api=> contect api in react is a built in feature that allows you to share data across
+						multiple component without prop drilling 
+
+		Create-context => create a context
+		Provide- context => wrap the component that need access with a provider and pass the data
+		Consume-context => access the data inside any nested component 
+
+		(data)											(print)
+		parent ---->  Card     ------> card2     -----> card3
+
+
+
+	react-router-dom=> it is a popular library in react to handle routing(navigation)
+						between different pages or components in a single page application
+
+
+		BrowserRouter ,Router => Enable Routing in your react app (wraps your routes)
+		Routes => A container for all your route
+		Route => define the path and component to the render.
+		Link => used for navigation (like a tag) but without reloading the page
+		Navigate => used to redirect users to another route
+		
+		
+
+			replace =>
+			a => Link
+			href => to
+
+			class => className
+
+
+
+
+
+		Hooks => react hooks are special function introduced in react 16.8, that lets you use state and other 
+				react feature without writting class component. 
+
+				call hooks at top level 
+
+		1-usestate => it is a hook that allows you to add state to a functional compoentnet.
+
+					const [state(variable), setstate(function)] = usestate("initial value")
+		
+		
+		
+		
+		, useparams, useeffect, 
+
+
+
+		how to add css in react => 
+
+		1 inline=> in opening tag , style={{key:"value}}
+		2 internal =>in opening tag , style={objectname}
+		3 external  => make an external css file
+
+		how to add bootstrap in react=>
+	1.	in html file add cdn link
+	2.  download bootstrap 
+	
+
+
+
+
+
+
+
+
+
+
+		
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
